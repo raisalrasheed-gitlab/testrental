@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ShoppingBag } from "lucide-react";
+import Logo from "@/components/Logo";
 
 export default function Navbar() {
     return (
@@ -11,9 +12,7 @@ export default function Navbar() {
 
                     {/* Logo - Left Side */}
                     <div className="flex items-center">
-                        <Link href="/" className="text-3xl font-serif font-bold tracking-tighter text-primary">
-                            AURELIA
-                        </Link>
+                        <Logo />
                     </div>
 
                     {/* Actions - Right Side */}

@@ -30,7 +30,7 @@ export const products: Product[] = [
         name: "Sapphire Dream Choker",
         category: "Necklaces",
         price: 320,
-        image: "https://images.unsplash.com/photo-1616110660985-97219179837f?q=80&w=1974&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop",
         featured: true,
     },
     {
@@ -83,14 +83,14 @@ export const products: Product[] = [
         name: "Sun-Kissed Topaz Loop",
         category: "Earrings",
         price: 140,
-        image: "https://images.unsplash.com/photo-1588444837495-c6cf5f37ef4f?q=80&w=1974&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=2070&auto=format&fit=crop",
     },
     {
         id: 12,
         name: "Silver Moonlight Studs",
         category: "Earrings",
         price: 95,
-        image: "https://images.unsplash.com/photo-1630019011930-c726202c3468?q=80&w=1974&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop",
     },
     {
         id: 13,
@@ -153,13 +153,13 @@ export const products: Product[] = [
         name: "Victorian Silver Locket",
         category: "Necklaces",
         price: 145,
-        image: "https://images.unsplash.com/photo-1611085583191-a3b15820bb29?q=80&w=1974&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop",
     },
     {
         id: 22,
         name: "Emerald Cut Tennis",
         category: "Bracelets",
         price: 480,
-        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=2070&auto=format&fit=crop",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop",
     }
 ];

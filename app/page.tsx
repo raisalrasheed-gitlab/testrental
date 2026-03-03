@@ -6,6 +6,7 @@ import Hero from "@/components/Hero";
 import PressLogos from "@/components/PressLogos";
 import Gallery from "@/components/Gallery";
 import ProductList from "@/components/ProductList";
+import InstagramReels from "@/components/InstagramReels";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -67,6 +68,7 @@ export default function Home() {
           title="Featured Pieces"
           subtitle="A handpicked selection of our most coveted statement jewellery."
         />
+        <InstagramReels />
       </div>
 
       <Footer />

@@ -32,9 +32,9 @@ export default function ProductList({
     const isDark = variant === "dark";
 
     return (
-        <section className={`py-24 transition-colors duration-500 ${isDark ? "bg-[#0a0a0a] text-white" : "bg-background text-foreground"}`}>
+        <section className={`py-12 md:py-16 transition-colors duration-500 ${isDark ? "bg-[#0a0a0a] text-white" : "bg-background text-foreground"}`}>
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                <div className="mb-16 text-center">
+                <div className="mb-12 md:mb-16 text-center">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}

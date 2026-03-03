@@ -1,16 +1,15 @@
 import Link from "next/link";
 import { Instagram, Facebook, Twitter, Mail } from "lucide-react";
+import Logo from "@/components/Logo";
 
 export default function Footer() {
     return (
-        <footer className="bg-[#1c1917] py-20 text-white">
+        <footer className="bg-[#1c1917] py-12 md:py-16 text-white">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-4">
                     <div className="md:col-span-1">
-                        <Link href="/" className="font-serif text-3xl font-bold tracking-tighter text-primary">
-                            AURELIA
-                        </Link>
-                        <p className="mt-6 text-sm leading-relaxed text-white/60">
+                        <Logo isDark={true} />
+                        <p className="mt-10 text-sm leading-relaxed text-white/40">
                             Redefining luxury through accessibility. Wear the world's most
                             coveted jewellery for your special moments.
                         </p>
